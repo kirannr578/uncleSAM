@@ -1,0 +1,36 @@
+{
+  "spending_level": "awards",
+  "limit": 50,
+  "results": [
+    {
+      "Award ID": "ABC123",
+      "Recipient Name": "Acme Corp",
+      "Recipient UEI": "ABCDEFGHJKL1",
+      "Award Amount": 120000.0,
+      "generated_internal_id": "CONT_AWD_ABC123_TEST_9700",
+      "NAICS": "541512",
+      "PSC": "D302",
+      "Awarding Agency": "Department of Defense",
+      "Awarding Sub Agency": "Army",
+      "Funding Agency": "Department of Defense",
+      "Funding Sub Agency": "Army",
+      "Description": "IT services",
+      "Start Date": "2021-01-01",
+      "End Date": "2022-01-01",
+      "Period of Performance Start Date": "2021-01-01",
+      "Period of Performance Current End Date": "2022-01-01",
+      "Contract Award Type": "DELIVERY ORDER",
+      "Award Type": "C",
+      "Place of Performance State Code": "VA",
+      "Place of Performance Country Code": "USA",
+      "Primary Place of Performance": "Virginia",
+      "Last Modified Date": "2022-06-01",
+      "Base Obligation Date": "2021-01-01"
+    }
+  ],
+  "page_metadata": {
+    "page": 1,
+    "hasNext": true
+  },
+  "messages": []
+}

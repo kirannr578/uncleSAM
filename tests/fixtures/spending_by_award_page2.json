@@ -1,0 +1,36 @@
+{
+  "spending_level": "awards",
+  "limit": 50,
+  "results": [
+    {
+      "Award ID": "XYZ999",
+      "Recipient Name": "Beta LLC",
+      "Recipient UEI": "ZZZZZZZZZZZ9",
+      "Award Amount": 50000.0,
+      "generated_internal_id": "CONT_AWD_XYZ999_TEST_9700",
+      "NAICS": "541512",
+      "PSC": "D302",
+      "Awarding Agency": "Department of Defense",
+      "Awarding Sub Agency": "Army",
+      "Funding Agency": "Department of Defense",
+      "Funding Sub Agency": "Army",
+      "Description": "Support services",
+      "Start Date": "2020-06-01",
+      "End Date": "2021-06-01",
+      "Period of Performance Start Date": "2020-06-01",
+      "Period of Performance Current End Date": "2021-06-01",
+      "Contract Award Type": "DEFINITIVE CONTRACT",
+      "Award Type": "A",
+      "Place of Performance State Code": "MD",
+      "Place of Performance Country Code": "USA",
+      "Primary Place of Performance": "Maryland",
+      "Last Modified Date": "2021-03-01",
+      "Base Obligation Date": "2020-06-01"
+    }
+  ],
+  "page_metadata": {
+    "page": 2,
+    "hasNext": false
+  },
+  "messages": []
+}

@@ -1,0 +1,47 @@
+{
+  "generated_unique_award_id": "CONT_AWD_ABC123_TEST_9700",
+  "piid": "ABC123",
+  "total_obligation": 120000.0,
+  "base_exercised_options": 120000.0,
+  "base_and_all_options": 120000.0,
+  "date_signed": "2021-01-01",
+  "description": "IT services detail",
+  "latest_transaction_contract_data": {
+    "number_of_offers_received": "3",
+    "extent_competed": "A",
+    "extent_competed_description": "FULL AND OPEN COMPETITION",
+    "solicitation_procedures": "NP",
+    "solicitation_procedures_description": "NEGOTIATED PROPOSAL/QUOTE",
+    "type_set_aside": "NONE",
+    "type_set_aside_description": "NO SET ASIDE USED.",
+    "fair_opportunity_limited": null,
+    "fair_opportunity_limited_description": null,
+    "type_of_contract_pricing": "J",
+    "type_of_contract_pricing_description": "FIRM FIXED PRICE",
+    "naics": "541512",
+    "naics_description": "COMPUTER SYSTEMS DESIGN SERVICES",
+    "product_or_service_code": "D302",
+    "product_or_service_description": "IT AND TELECOM - SYSTEMS DEVELOPMENT",
+    "small_business_competitive": true
+  },
+  "period_of_performance": {
+    "start_date": "2021-01-01",
+    "end_date": "2022-01-01",
+    "potential_end_date": "2022-01-01"
+  },
+  "awarding_agency": {
+    "office_agency_name": "Army Contracting Office",
+    "toptier_agency": {"name": "Department of Defense"},
+    "subtier_agency": {"name": "Department of the Army"}
+  },
+  "funding_agency": {
+    "toptier_agency": {"name": "Department of Defense"},
+    "subtier_agency": {"name": "Department of the Army"}
+  },
+  "recipient": {
+    "recipient_name": "Acme Corp",
+    "recipient_uei": "ABCDEFGHJKL1",
+    "business_categories": ["Category Business", "Small Business"]
+  },
+  "parent_award": {}
+}
